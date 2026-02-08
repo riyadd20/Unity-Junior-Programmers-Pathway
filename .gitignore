@@ -1,0 +1,77 @@
+# ===============================
+# Unity generated folders
+# ===============================
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# ===============================
+# Build outputs
+# ===============================
+[Bb]uild/
+[Bb]uilds/
+*.apk
+*.aab
+*.app
+*.exe
+*.unitypackage
+*.zip
+*.wasm
+*.data
+index.html
+
+# ===============================
+# Crash & log files
+# ===============================
+*.log
+sysinfo.txt
+mono_crash.*
+
+# ===============================
+# Visual Studio / Rider / VSCode
+# ===============================
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.sln
+*.unityproj
+*.user
+*.userprefs
+*.tmp
+*.pidb
+*.pdb
+*.mdb
+*.opendb
+
+# ===============================
+# macOS
+# ===============================
+.DS_Store
+
+# ===============================
+# Unity meta for generated files
+# ===============================
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# ===============================
+# Memory / recordings
+# ===============================
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+# ===============================
+# Addressables (generated)
+# ===============================
+/Assets/StreamingAssets/aa*
+/Assets/AddressableAssetsData/*/*.bin*
+/Assets/Addressables_Temp*
+
+# ===============================
+# Visual Scripting generated
+# ===============================
+/Assets/Unity.VisualScripting.Generated/
